@@ -100,3 +100,8 @@ A true single frontend or monorepo is a later decision, based on maintainability
 ## Immediate next technical artifact
 
 A small synthetic golden-case format for fractionation/maths, consumed by **independent C# and TS tests**, without any patient information. Then an explicit, clinically conservative dose-grid contract extending HFC's existing prototype only after geometry tests pass.
+
+## P7.4 — проверка метаданных DVH
+
+[Синтетический экспорт .NET и воспроизведение тестов](hfc-synthetic-dvh.md)
+охватывают только контракт HFC 0.1.0. Обмен вокселями и клиническое применение остаются за его пределами.
