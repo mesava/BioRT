@@ -1,0 +1,486 @@
+{
+  "lung-v20": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "both-lungs-minus-gtv-igtv",
+      "volumeBasis": "bilateral-lungs-minus-gtv-or-igtv",
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "linear",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "lung SBRT",
+      "priorRadiotherapy": "none",
+      "population": "small-peripheral-lung-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "missing-roi-review": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": null,
+      "volumeBasis": null,
+      "sourceModelContour": null,
+      "definitionReviewed": false
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "linear",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "lung SBRT",
+      "priorRadiotherapy": "none",
+      "population": "small-peripheral-lung-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "missing-frame": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "both-lungs-minus-gtv-igtv",
+      "volumeBasis": "bilateral-lungs-minus-gtv-or-igtv",
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": null,
+      "frameMatchQa": "unknown",
+      "maskQa": "unknown",
+      "registration": "unknown"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "unknown",
+        "volumeNormalization": "unknown",
+        "doseBinWidthGy": null,
+        "interpolation": "unknown",
+        "maxDefinition": "unknown",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": null
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "lung SBRT",
+      "priorRadiotherapy": "none",
+      "population": "small-peripheral-lung-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "frame-mismatch": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "both-lungs-minus-gtv-igtv",
+      "volumeBasis": "bilateral-lungs-minus-gtv-or-igtv",
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74002",
+      "frameMatchQa": "fail",
+      "maskQa": "unknown",
+      "registration": "unregistered"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "unknown",
+        "volumeNormalization": "unknown",
+        "doseBinWidthGy": null,
+        "interpolation": "unknown",
+        "maxDefinition": "unknown",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": null
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "lung SBRT",
+      "priorRadiotherapy": "none",
+      "population": "small-peripheral-lung-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "unknown-course": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "both-lungs-minus-gtv-igtv",
+      "volumeBasis": "bilateral-lungs-minus-gtv-or-igtv",
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "unknown",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "linear",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": null,
+      "technique": null,
+      "priorRadiotherapy": "unknown",
+      "population": null,
+      "populationReviewed": false,
+      "fractionDeliveryPattern": "unknown",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": null,
+      "simultaneousPhaseDoseSum": "unknown",
+      "interCourseAccumulation": "unverified"
+    }
+  },
+  "two-phases": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-lung-rilt-v20-10to15pct",
+    "endpointId": "lung-symptomatic-rilt",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "both-lungs-minus-gtv-igtv",
+      "volumeBasis": "bilateral-lungs-minus-gtv-or-igtv",
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Vx",
+        "xGy": 20
+      },
+      "unit": "%",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "linear",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "lung SBRT",
+      "priorRadiotherapy": "none",
+      "population": "small-peripheral-lung-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 2,
+      "simultaneousPhaseDoseSum": "unknown",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "optic-dmax": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-optic-dmax-1fx-10gy",
+    "endpointId": "optic-pathway-radiation-neuropathy",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "optic-nerve-or-chiasm",
+      "volumeBasis": null,
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "Dmax"
+      },
+      "unit": "Gy",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "not-applicable",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "none",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 1,
+      "technique": "SRS",
+      "priorRadiotherapy": "none",
+      "population": "lesions-near-optic-pathways",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "vessel-dcc": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-major-vessel-d0p5cc-5fx-20gy",
+    "endpointId": "major-vessel-grade3plus-bleeding",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "carotid-major-vessel",
+      "volumeBasis": null,
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "D0.5cc"
+      },
+      "unit": "Gy",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "not-applicable",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "step",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "head-and-neck SBRT reirradiation",
+      "priorRadiotherapy": "yes",
+      "population": "head-neck-reirradiation",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "nonconsecutive",
+      "prescriptionTargets": [],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  },
+  "unselected-rx": {
+    "contractVersion": "hfc-dvh-context/0.1.0",
+    "dataClass": "synthetic",
+    "producer": "BioRT",
+    "constraintId": "hytec-prostate-sbrt-bladder-vrx-5to10cc",
+    "endpointId": "bladder-prostate-sbrt-late-urinary-toxicity",
+    "roi": {
+      "number": 7,
+      "name": "SYNTHETIC_ROI",
+      "reportingContour": "bladder-source-defined",
+      "volumeBasis": null,
+      "sourceModelContour": null,
+      "definitionReviewed": true
+    },
+    "geometry": {
+      "rtdoseFrameOfReferenceUid": "2.25.74001",
+      "rtstructFrameOfReferenceUid": "2.25.74001",
+      "frameMatchQa": "pass",
+      "maskQa": "pass",
+      "registration": "same-frame"
+    },
+    "measurement": {
+      "metric": {
+        "kind": "custom",
+        "customLabel": "V(Rx dose)"
+      },
+      "unit": "cc",
+      "doseBasis": "physical-total-gy",
+      "thresholdSide": "at-or-above",
+      "dvh": {
+        "curve": "cumulative",
+        "volumeNormalization": "relative-percent",
+        "doseBinWidthGy": 0.1,
+        "interpolation": "linear",
+        "maxDefinition": "sampled-voxel-maximum",
+        "maxDefinitionReviewed": false,
+        "sampledVolumeCc": 0.75
+      }
+    },
+    "treatment": {
+      "fractions": 5,
+      "technique": "prostate SBRT",
+      "priorRadiotherapy": "none",
+      "population": "prostate-sbrt",
+      "populationReviewed": true,
+      "fractionDeliveryPattern": "other",
+      "prescriptionTargets": [
+        {
+          "targetId": "A",
+          "physicalTotalDoseGy": 35
+        },
+        {
+          "targetId": "B",
+          "physicalTotalDoseGy": 40
+        }
+      ],
+      "selectedPrescriptionTargetId": null,
+      "phaseCount": 1,
+      "simultaneousPhaseDoseSum": "not-applicable",
+      "interCourseAccumulation": "none"
+    }
+  }
+}
